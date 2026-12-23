@@ -1,24 +1,16 @@
-# Python and virtual environments
+# Python
+.venv/
 venv/
 env/
 __pycache__/
 *.pyc
 .env
 
-# Migration Tool Data / Secrets (DO NOT COMMIT)
-liked.csv
-library.csv
+# Session cookies (DO NOT COMMIT)
+data/
 headers.txt
 oauth.json
-progress.json
-failed_songs.csv
-logs.txt
-settings.json
-history.json
-.agents/
 
-# Local Assets & Batch
-assets/*.ttf
-assets/*.png
-assets/*.jpg
+# Your music library and results
+*.csv
 csv_batch/

@@ -15,8 +15,8 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Zip Release
-        run: |
-          zip -r migratify-${{ github.ref_name }}.zip . -x "*.git*" "venv/*" "__pycache__/*" "headers.txt" "oauth.json" "progress.json" "*.csv" "*.pyc" ".env" "logs.txt"
+        # git archive packs only committed files, so local secrets can't slip in.
+        run: git archive --format=zip --output=migratify-${{ github.ref_name }}.zip HEAD
 
       - name: Create Release
         uses: softprops/action-gh-release@v2
